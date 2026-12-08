@@ -1,1 +1,1 @@
-Please refer to [openeye-CamSI sim](https://github.com/chili-chips-ba/openeye-CamSI/tree/main/2.sim)
+Please refer to [openeye-CamSI sim](https://github.com/chili-chips/openeye-CamSI/tree/main/2.sim)
